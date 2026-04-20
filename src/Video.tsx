@@ -1,52 +1,32 @@
-import React from "react"
-import { AbsoluteFill, Sequence, Html5Audio, staticFile } from "remotion"
-import data from "./video_data.json"
-import * as Templates from "./templates"
+import { Series } from "remotion";
+import * as Templates from "./templates";
+import data from "./video_data.json";
 
 export const GlassVideo = () => {
+  return (
+    <Series>
+      {data.scenes.map((scene, i) => {
+        // 1. Grab the component from our library
+        const Component = Templates[scene.template as keyof typeof Templates];
 
-let cursor = 0
+        // 2. Safety Check: If AI gives a wrong name, don't crash the render
+        if (!Component) {
+          console.error(`Template "${scene.template}" not found!`);
+          return null;
+        }
 
-return (
-
-<AbsoluteFill>
-
-{data.scenes.map((scene, i) => {
-
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-const Component = Templates[scene.template as keyof typeof Templates] as React.ComponentType<any>
-
-if (!Component) {
-throw new Error(`Template not found ${scene.template}`)
-}
-
-const frames = (scene.duration || 3) * 60
-
-const seq = (
-
-<Sequence
-key={i}
-from={cursor}
-durationInFrames={frames}
->
-
-{scene.audio && (
-<Html5Audio src={staticFile(scene.audio)} />
-)}
-
-<Component {...scene.props} durationInFrames={frames} />
-
-</Sequence>
-
-)
-
-cursor += frames
-
-return seq
-
-})}
-
-</AbsoluteFill>
-
-)
-}
+        return (
+          <Series.Sequence
+            key={i}
+            durationInFrames={scene.duration * 60} // Assuming 60fps
+          >
+            <Component
+              {...scene.props}
+              durationInFrames={scene.duration * 60}
+            />
+          </Series.Sequence>
+        );
+      })}
+    </Series>
+  );
+};

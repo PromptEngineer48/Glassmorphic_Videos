@@ -7,9 +7,126 @@
         "subtitle": "Run powerful AI locally",
         "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
       },
+      "audio": "sound_effects/Tech_logo.mp3",
       "duration": 8
     }
   ]
 }
+
+
+{
+  "scenes": [
+    {
+      "template": "GlassDonut",
+      "props": {
+        "title": "Bench Mark",
+        "value": 89,
+        "label": "Quarterly Target",
+        "accentColor": "#3b82f6",
+        "background": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe"
+      },
+      "duration": 6
+    }
+  ]
+}
+
+{
+  "scenes": [
+    {
+      "template": "Glass2Donut",
+      "props": {
+        "title": "Efficiency Boost",
+        "leftValue": 40,
+        "leftLabel": "Manual",
+        "rightValue": 95,
+        "rightLabel": "AI Swarm",
+        "accentColor": "#a78bfa",
+        "background": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+      },
+      "duration": 6
+    }
+  ]
+}
+
+
+{
+  "scenes": [
+    {
+      "template": "Glass3Donut",
+      "props": {
+        "title": "System Performance Metrics",
+        "values": [65, 88, 42],
+        "labels": ["Processing Speed", "Network Stability", "Memory Load"],
+        "accentColor": "#00f2fe",
+        "background": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+      },
+      "duration": 8
+    }
+  ]
+}
+
+
+{
+  "scenes": [
+    {
+      "template": "GlassCodeBlock",
+      "props": {
+        "title": "Run model locally",
+        "language": "bash",
+        "code": "curl -fsSL https://ollama.com/install.sh | sh\nollama run ollama/llama2:7b",
+        "accentColor": "#22c55e",
+        "background": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+      },
+      "duration": 5
+    }
+  ]
+}
+
+
+{
+  "scenes": [
+    {
+      "template": "GlassBarChart",
+      "props": {
+        "title": "Model Performance Benchmark",
+
+        "values": [82, 91, 76, 88, 69, 95, 73, 86],
+
+        "labels": [
+          "GPT-4",
+          "Claude",
+          "Gemini",
+          "Mistral",
+          "Llama",
+          "DeepSeek",
+          "Yi",
+          "Mixtral"
+        ],
+
+        "accentColor": "#2563eb",
+
+        "background": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+      },
+
+      "duration": 8
+    }
+  ]
+}
+
+
+{
+  "scenes": [
+    {
+      "template": "GlassVideoSection",
+      "props": {
+        "video": "videos/drone_hills.mp4",
+        "title": "AI is Changing Everything",
+        "subtitle": "From automation to creativity, the future is being built right now."
+      },
+      "duration": 6
+    }
+  ]
+}
+
 
 
