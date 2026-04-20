@@ -1,38 +1,52 @@
-import React from "react";
-import { AbsoluteFill, Sequence, Audio, useVideoConfig } from "remotion";
-import videoData from "./video_data.json";
-import { GlassHero } from "./templates/GlassHero";
+import React from "react"
+import { AbsoluteFill, Sequence, Html5Audio, staticFile } from "remotion"
+import data from "./video_data.json"
+import * as Templates from "./templates"
 
-export const Video: React.FC = () => {
-  const { fps } = useVideoConfig();
+export const GlassVideo = () => {
 
-  let currentFrame = 0;
+let cursor = 0
 
-  return (
-    <AbsoluteFill>
-      {videoData.scenes.map((scene: any, i: number) => {
-        const durationInFrames = Math.round(scene.duration * fps);
-        const startFrame = currentFrame;
+return (
 
-        currentFrame += durationInFrames;
+<AbsoluteFill>
 
-        if (scene.template === "GlassHero") {
-          return (
-            <Sequence
-              key={i}
-              from={startFrame}
-              durationInFrames={durationInFrames}
-            >
-              {/* background music */}
-              {scene.audio && <Audio src={scene.audio} volume={0.4} />}
+{data.scenes.map((scene, i) => {
 
-              <GlassHero {...scene.props} durationInFrames={durationInFrames} />
-            </Sequence>
-          );
-        }
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const Component = Templates[scene.template as keyof typeof Templates] as React.ComponentType<any>
 
-        return null;
-      })}
-    </AbsoluteFill>
-  );
-};
+if (!Component) {
+throw new Error(`Template not found ${scene.template}`)
+}
+
+const frames = (scene.duration || 3) * 60
+
+const seq = (
+
+<Sequence
+key={i}
+from={cursor}
+durationInFrames={frames}
+>
+
+{scene.audio && (
+<Html5Audio src={staticFile(scene.audio)} />
+)}
+
+<Component {...scene.props} durationInFrames={frames} />
+
+</Sequence>
+
+)
+
+cursor += frames
+
+return seq
+
+})}
+
+</AbsoluteFill>
+
+)
+}
