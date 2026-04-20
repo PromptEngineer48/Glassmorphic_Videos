@@ -5,6 +5,7 @@ import {
   spring,
   useVideoConfig,
   staticFile,
+  OffthreadVideo,
 } from "remotion";
 
 export interface GlassOutroProps {
@@ -12,6 +13,7 @@ export interface GlassOutroProps {
   subtitle?: string;
   logo?: string;
   background?: string;
+  backgroundVideo?: string;
   accentColor?: string;
   durationInFrames?: number;
 }
@@ -23,7 +25,9 @@ export const GlassOutro = ({
 
   logo = "logos/logo.png",
 
-  background = "https://images.unsplash.com/photo-1557683316-973673baf926",
+  background,
+
+  backgroundVideo,
 
   accentColor = "#00e0ff",
 
@@ -75,18 +79,27 @@ export const GlassOutro = ({
       {/* animated background */}
       <AbsoluteFill
         style={{
-          backgroundImage: `url(${background})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-
+          overflow: "hidden",
           transform: `scale(${bgScale})`,
-
-          filter: `
-            brightness(0.7)
-            blur(6px)
-          `,
+          filter: "brightness(0.7) blur(6px)",
         }}
-      />
+      >
+        {backgroundVideo ? (
+          <OffthreadVideo
+            src={staticFile(backgroundVideo)}
+            style={{ width: "100%", height: "100%", objectFit: "cover" }}
+          />
+        ) : (
+          <AbsoluteFill
+            style={{
+              backgroundImage: background ? `url(${background})` : undefined,
+              background: background ? undefined : "linear-gradient(135deg, #0f0c29, #302b63, #24243e)",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+            }}
+          />
+        )}
+      </AbsoluteFill>
 
       {/* glass container */}
       <AbsoluteFill
@@ -180,7 +193,7 @@ export const GlassOutro = ({
           {/* accent line */}
           <div
             style={{
-              width: 120,
+              width: 160,
 
               height: 4,
 
@@ -188,7 +201,9 @@ export const GlassOutro = ({
 
               borderRadius: 999,
 
-              background: accentColor,
+              background: `linear-gradient(90deg, transparent, ${accentColor}, transparent)`,
+
+              boxShadow: `0 0 20px ${accentColor}`,
 
               opacity: glow,
             }}

@@ -129,4 +129,27 @@
 }
 
 
+{
+  "scenes": [
+    {
+      "template": "GlassOutro",
+
+      "props": {
+        "title": "Thank you for watching",
+
+        "subtitle": "Subscribe for more AI videos",
+
+        "logo": "logos/logo.png",
+
+        "accentColor": "#00e0ff",
+
+        "backgroundVideo": "videos/drone_hills.mp4"
+      },
+
+      "duration": 6
+    }
+  ]
+}
+
+
 
