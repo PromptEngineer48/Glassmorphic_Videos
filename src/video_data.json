@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {
+      "template": "GlassHero",
+      "props": {
+        "title": "Gemma 4",
+        "subtitle": "Run powerful AI locally",
+        "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
+      },
+      "audio": "sound_effects/Tech_logo.mp3",
+      "duration": 8
+    }
+  ]
+}
