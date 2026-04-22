@@ -7,6 +7,8 @@ import {
   staticFile,
   OffthreadVideo,
 } from "remotion";
+import { resolveBackground, isAnimatedBg } from "../lib/backgrounds";
+import { AnimatedBackground, AnimatedBgKey } from "../lib/AnimatedBackground";
 
 export interface GlassOutroProps {
   title: string;
@@ -89,10 +91,12 @@ export const GlassOutro = ({
             src={staticFile(backgroundVideo)}
             style={{ width: "100%", height: "100%", objectFit: "cover" }}
           />
+        ) : isAnimatedBg(background) ? (
+          <AnimatedBackground preset={background as AnimatedBgKey} accentColor={accentColor} />
         ) : (
           <AbsoluteFill
             style={{
-              backgroundImage: background ? `url(${background})` : undefined,
+              backgroundImage: resolveBackground(background) ? `url(${resolveBackground(background)})` : undefined,
               background: background ? undefined : "linear-gradient(135deg, #0f0c29, #302b63, #24243e)",
               backgroundSize: "cover",
               backgroundPosition: "center",

@@ -44,7 +44,73 @@ This file drives a fully automated video renderer. Your only job is to output va
   - `sound_effects/stuttering_effect.mp3`
 - `duration` — scene length in seconds. Minimum 4. Recommended range per template shown below.
 - Local video files go in `"video": "videos/filename.mp4"` and local images go in `"logo": "logos/filename.png"`
-- Remote image URLs (Unsplash etc.) can be used directly in `background`
+
+---
+
+## Background System
+
+Every template accepts a `background` prop. The system resolves it smartly — you never need to think about local vs remote:
+
+### Option 1 — Animated preset (most impressive, zero assets needed)
+Live animated backgrounds rendered in code — no image files required. Uses the template's `accentColor` for particles/glows:
+
+| Key | What it looks like |
+|---|---|
+| `"particles"` | Floating glowing dots with connecting lines — dark space feel |
+| `"aurora"` | Slow-moving aurora/nebula blobs with twinkling stars |
+| `"grid-wave"` | Neon perspective grid with horizon glow — cyberpunk/tech |
+| `"plasma-orbs"` | Large chromatic plasma balls drifting with glowing trails — dark cosmic, vivid |
+| `"matrix-rain"` | Falling katakana/hex characters in columns with scanlines — digital/hacker |
+| `"nebula"` | Deep space nebula with dust clouds, filaments, and multi-color star field |
+| `"hex-grid"` | Hexagonal honeycomb lattice with ripple pulse wave and hot-cell flicker |
+
+```json
+{ "background": "particles", "accentColor": "#a78bfa" }
+```
+
+### Option 2 — Static photo preset (recommended for variety)
+Real images stored in `public/backgrounds/`, always available offline:
+
+| Key | Mood |
+|---|---|
+| `"dark-mesh"` | Dark abstract mesh — good for tech/data scenes |
+| `"blue-cosmos"` | Deep blue space — cinematic, wide appeal |
+| `"purple-haze"` | Purple bokeh glow — creative, brand-forward |
+| `"mountain-dark"` | Dark moody mountain — nature/outdoors |
+| `"neon-city"` | Neon cityscape — urban/modern/startup |
+| `"starfield"` | Stars in space — big vision, aspirational |
+
+```json
+{ "background": "dark-mesh" }
+```
+
+### Option 3 — Live URL (dynamic override)
+If you have found a relevant image URL (Unsplash, Pexels, etc.), pass it directly. The system detects `http://` or `https://` and uses it as-is:
+
+```json
+{ "background": "https://images.unsplash.com/photo-XXXX?w=1920&q=80" }
+```
+
+### Option 4 — No background (gradient fallback)
+Omit `background` entirely. The template falls back to its built-in `backgroundGradient` default:
+
+```json
+{ "background": null }
+```
+
+### Priority logic
+Animated key → `https://...` URL → static preset key → local path → gradient fallback (if omitted)
+
+### Choosing the right background
+- **Tech/data/stats scenes** → `"particles"` or `"dark-mesh"`
+- **Chart/line data scenes** → `"grid-wave"` (the grid mirrors the data aesthetic)
+- **Brand/logo/intro scenes** → `"aurora"` or `"purple-haze"`
+- **Quote/testimonial scenes** → `"mountain-dark"` or `"neon-city"`
+- **Terminal/code scenes** → `"particles"` with `accentColor: "#22c55e"` (green matrix feel)
+- **Hero/opener scenes** → `"aurora"` or `"starfield"`
+- **Mixed video** → vary across scenes for visual rhythm — don't repeat the same background twice in a row
+
+---
 
 ---
 

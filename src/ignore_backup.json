@@ -1,0 +1,68 @@
+{
+  "scenes": [
+    {
+      "template": "GlassHero",
+      "props": {
+        "title": "The Future of AI",
+        "subtitle": "What's coming in the next 5 years",
+        "tagline": "Deep Dive",
+        "background": "aurora",
+        "accentColor": "#a78bfa"
+      },
+      "duration": 6
+    },
+    {
+      "template": "GlassStat",
+      "props": {
+        "value": "200M",
+        "label": "ChatGPT users in 2024",
+        "tagline": "Adoption",
+        "background": "particles",
+        "accentColor": "#00e0ff"
+      },
+      "duration": 6
+    },
+    {
+      "template": "GlassComparison",
+      "props": {
+        "title": "AI vs Traditional Software",
+        "left": {
+          "label": "Traditional",
+          "icon": "🐢",
+          "points": ["Fixed rules", "Manual updates", "Breaks on edge cases"]
+        },
+        "right": {
+          "label": "AI-Powered",
+          "icon": "⚡",
+          "points": ["Learns from data", "Self-improving", "Handles ambiguity"]
+        },
+        "background": "grid-wave",
+        "accentColor": "#22c55e"
+      },
+      "duration": 8
+    },
+    {
+      "template": "GlassQuote",
+      "props": {
+        "quote": "AI will be the most transformative technology humanity has ever developed.",
+        "author": "Sundar Pichai",
+        "role": "CEO, Google",
+        "background": "mountain-dark",
+        "accentColor": "#f59e0b"
+      },
+      "duration": 7
+    },
+    {
+      "template": "GlassCenteredText",
+      "props": {
+        "tagline": "The takeaway",
+        "title": "Start building now.",
+        "text": "The window to get ahead is still open.",
+        "background": "aurora",
+        "accentColor": "#a78bfa",
+        "textAlign": "center"
+      },
+      "duration": 5
+    }
+  ]
+}

@@ -7,6 +7,8 @@ import {
   Img,
   staticFile,
 } from "remotion";
+import { resolveBackground, isAnimatedBg } from "../lib/backgrounds";
+import { AnimatedBackground } from "../lib/AnimatedBackground";
 
 export interface GlassLogoIntroProps {
   /** Path relative to public/ e.g. "logos/logo.png" */
@@ -86,7 +88,7 @@ export const GlassLogoIntro = ({
     <AbsoluteFill
       style={{
         background: background ? "#000" : backgroundGradient,
-        backgroundImage: background ? `url(${staticFile(background)})` : undefined,
+        backgroundImage: resolveBackground(background) ? `url(${resolveBackground(background)})` : undefined,
         backgroundSize: "cover",
         backgroundPosition: "center",
         transform: `scale(${bgScale})`,
@@ -96,7 +98,10 @@ export const GlassLogoIntro = ({
         opacity: masterOpacity,
       }}
     >
-      {background && (
+      {isAnimatedBg(background) && (
+        <AnimatedBackground preset={background as any} accentColor={accentColor} />
+      )}
+      {background && !isAnimatedBg(background) && (
         <AbsoluteFill style={{ background: `rgba(0,0,0,${overlayOpacity})` }} />
       )}
 

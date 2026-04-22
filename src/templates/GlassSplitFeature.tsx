@@ -1,13 +1,15 @@
 import {AbsoluteFill} from "remotion"
 import {GlassCard} from "./GlassCard"
+import { resolveBackground, isAnimatedBg } from "../lib/backgrounds"
+import { AnimatedBackground, AnimatedBgKey } from "../lib/AnimatedBackground"
 
 export const GlassSplitFeature =
-({title,text,image,background}) => (
+({title,text,image,background,accentColor="#a78bfa"}) => (
 
 <AbsoluteFill
 style={{
 
-backgroundImage:`url(${background})`,
+backgroundImage: (!isAnimatedBg(background) && resolveBackground(background)) ? `url(${resolveBackground(background)})` : undefined,
 backgroundSize:"cover",
 
 display:"grid",
@@ -18,6 +20,12 @@ padding:80
 
 }}
 >
+
+{isAnimatedBg(background) && (
+  <AbsoluteFill style={{zIndex:0}}>
+    <AnimatedBackground preset={background as AnimatedBgKey} accentColor={accentColor} />
+  </AbsoluteFill>
+)}
 
 <GlassCard>
 

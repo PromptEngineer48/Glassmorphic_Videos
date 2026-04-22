@@ -5,6 +5,8 @@ import {
   spring,
   useVideoConfig,
 } from "remotion";
+import { resolveBackground, isAnimatedBg } from "../lib/backgrounds";
+import { AnimatedBackground, AnimatedBgKey } from "../lib/AnimatedBackground";
 
 export interface GlassBarChartProps {
   title: string;
@@ -140,20 +142,19 @@ export const GlassBarChart = ({
   return (
     <AbsoluteFill>
       {/* background */}
-      <AbsoluteFill
-        style={{
-          backgroundImage: `url(${background})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-
-          transform: `scale(${bgScale})`,
-
-          filter: `
-            brightness(1.05)
-            blur(1px)
-          `,
-        }}
-      />
+      {isAnimatedBg(background) ? (
+        <AnimatedBackground preset={background as AnimatedBgKey} accentColor={accentColor} />
+      ) : (
+        <AbsoluteFill
+          style={{
+            backgroundImage: resolveBackground(background) ? `url(${resolveBackground(background)})` : undefined,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            transform: `scale(${bgScale})`,
+            filter: "brightness(1.05) blur(1px)",
+          }}
+        />
+      )}
 
       {/* content */}
       <AbsoluteFill

@@ -3,158 +3,41 @@
     {
       "template": "GlassHero",
       "props": {
-        "title": "AI in 2025",
-        "subtitle": "Every metric you need to know",
-        "tagline": "Full Breakdown",
-        "accentColor": "#a78bfa",
-        "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
-      },
-      "duration": 8
-    },
-    {
-      "template": "GlassLogoIntro",
-      "props": {
-        "logo": "logos/logo.png",
-        "name": "PromptEngineer",
-        "tagline": "AI tools for builders",
-        "accentColor": "#a78bfa"
+        "title": "System Override",
+        "subtitle": "The machines are taking over",
+        "tagline": "Incoming",
+        "background": "matrix-rain",
+        "accentColor": "#00ff41"
       },
       "duration": 6
     },
     {
-      "template": "Glass2Stats",
+      "template": "GlassStat",
       "props": {
-        "leftValue": "10x",
-        "leftLabel": "faster code generation",
-        "rightValue": "67%",
-        "rightLabel": "reduction in bugs",
-        "tagline": "Measured Results",
-        "accentColor": "#00e0ff",
-        "background": "https://images.unsplash.com/photo-1518770660439-4636190af475"
+        "value": "∞",
+        "label": "Possibilities unlocked",
+        "tagline": "Scale",
+        "background": "plasma-orbs",
+        "accentColor": "#f472b6"
+      },
+      "duration": 5
+    },
+    {
+      "template": "GlassSteps",
+      "props": {
+        "title": "How it works",
+        "steps": ["Collect data", "Train the model", "Deploy at scale"],
+        "background": "hex-grid",
+        "accentColor": "#06b6d4"
       },
       "duration": 7
     },
     {
-      "template": "GlassProgress",
-      "props": {
-        "title": "Model Capabilities",
-        "accentColor": "#6366f1",
-        "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
-        "items": [
-          { "label": "Coding", "value": 96 },
-          { "label": "Reasoning", "value": 91 },
-          { "label": "Math", "value": 84 },
-          { "label": "Vision", "value": 78 },
-          { "label": "Multilingual", "value": 72 }
-        ]
-      },
-      "duration": 9
-    },
-    {
-      "template": "GlassLineChart",
-      "props": {
-        "title": "Monthly Active Users",
-        "callout": "+340%",
-        "calloutLabel": "growth in 12 months",
-        "accentColor": "#22c55e",
-        "background": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
-        "values": [12, 18, 24, 31, 40, 58, 74, 95, 130, 180, 240, 320],
-        "labels": [
-          "Jan",
-          "Feb",
-          "Mar",
-          "Apr",
-          "May",
-          "Jun",
-          "Jul",
-          "Aug",
-          "Sep",
-          "Oct",
-          "Nov",
-          "Dec"
-        ]
-      },
-      "duration": 9
-    },
-    {
-      "template": "GlassStackCards",
-      "props": {
-        "heading": "Why Developers Choose It",
-        "accentColor": "#f472b6",
-        "background": "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
-        "items": [
-          {
-            "icon": "⚡",
-            "title": "Blazing Fast",
-            "text": "Responses in under 200ms with edge-optimized inference."
-          },
-          {
-            "icon": "🔒",
-            "title": "Private by Default",
-            "text": "Zero data retention. Your prompts never leave your infra."
-          },
-          {
-            "icon": "🧠",
-            "title": "Long Context",
-            "text": "200K token window handles entire codebases in one shot."
-          },
-          {
-            "icon": "🔧",
-            "title": "Tool Use",
-            "text": "Native function calling with structured JSON output."
-          }
-        ]
-      },
-      "duration": 10
-    },
-    {
-      "template": "GlassComparison",
-      "props": {
-        "title": "Manual vs AI-Assisted Development",
-        "accentColor": "#22c55e",
-        "background": "https://images.unsplash.com/photo-1497366216548-37526070297c",
-        "left": {
-          "label": "Manual",
-          "icon": "🐌",
-          "points": [
-            "Write boilerplate from scratch every time",
-            "Hours spent on repetitive CRUD code",
-            "Tests written last — or never",
-            "Docs always out of date"
-          ]
-        },
-        "right": {
-          "label": "With AI",
-          "icon": "🚀",
-          "points": [
-            "Generate full components in seconds",
-            "Focus only on business logic",
-            "Tests auto-generated alongside code",
-            "Docs written inline, always current"
-          ]
-        }
-      },
-      "duration": 10
-    },
-    {
-      "template": "GlassTerminal",
-      "props": {
-        "title": "Deploy in 3 commands",
-        "accentColor": "#22c55e",
-        "lines": [
-          "npm install -g @anthropic-ai/sdk",
-          "export ANTHROPIC_API_KEY=sk-ant-...",
-          "node run-agent.js --task 'build me a landing page'"
-        ]
-      },
-      "duration": 9
-    },
-    {
       "template": "GlassOutro",
       "props": {
-        "title": "That's all 22 templates.",
-        "subtitle": "Subscribe for more AI dev content",
-        "logo": "logos/logo.png",
+        "title": "See you out there",
+        "subtitle": "somewhere in the cosmos",
+        "background": "nebula",
         "accentColor": "#a78bfa"
       },
       "duration": 6

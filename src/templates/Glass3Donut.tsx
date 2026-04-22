@@ -5,6 +5,8 @@ import {
   spring,
   useVideoConfig,
 } from "remotion";
+import { resolveBackground, isAnimatedBg } from "../lib/backgrounds";
+import { AnimatedBackground, AnimatedBgKey } from "../lib/AnimatedBackground";
 
 export interface Glass3DonutProps {
   title: string;
@@ -120,14 +122,18 @@ export const Glass3Donut = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#080b12", overflow: "hidden" }}>
-      <AbsoluteFill
-        style={{
-          backgroundImage: background ? `url(${background})` : undefined,
-          backgroundSize: "cover",
-          transform: `scale(${bgScale})`,
-          filter: "brightness(0.35) blur(6px)",
-        }}
-      />
+      {isAnimatedBg(background) ? (
+        <AnimatedBackground preset={background as AnimatedBgKey} accentColor={accentColor} />
+      ) : (
+        <AbsoluteFill
+          style={{
+            backgroundImage: resolveBackground(background) ? `url(${resolveBackground(background)})` : undefined,
+            backgroundSize: "cover",
+            transform: `scale(${bgScale})`,
+            filter: "brightness(0.35) blur(6px)",
+          }}
+        />
+      )}
 
       <AbsoluteFill
         style={{

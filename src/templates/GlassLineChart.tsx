@@ -5,6 +5,8 @@ import {
   spring,
   useVideoConfig,
 } from "remotion";
+import { resolveBackground, isAnimatedBg } from "../lib/backgrounds";
+import { AnimatedBackground } from "../lib/AnimatedBackground";
 
 export interface GlassLineChartProps {
   title: string;
@@ -142,8 +144,8 @@ export const GlassLineChart = ({
   return (
     <AbsoluteFill
       style={{
-        background: background ? undefined : backgroundGradient,
-        backgroundImage: background ? `url(${background})` : undefined,
+        background: (background && !isAnimatedBg(background)) ? undefined : backgroundGradient,
+        backgroundImage: resolveBackground(background) ? `url(${resolveBackground(background)})` : undefined,
         backgroundSize: "cover",
         backgroundPosition: "center",
         transform: `scale(${bgScale})`,
@@ -152,7 +154,10 @@ export const GlassLineChart = ({
         justifyContent: "center",
       }}
     >
-      {background && (
+      {isAnimatedBg(background) && (
+        <AnimatedBackground preset={background as any} accentColor={accentColor} />
+      )}
+      {background && !isAnimatedBg(background) && (
         <AbsoluteFill style={{ background: `rgba(0,0,0,${overlayOpacity})` }} />
       )}
 
