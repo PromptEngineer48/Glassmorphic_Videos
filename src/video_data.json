@@ -3,153 +3,161 @@
     {
       "template": "GlassHero",
       "props": {
-        "title": "Kimi K2.6",
-        "subtitle": "Advancing Open-Source Coding & Agentic AI",
-        "tagline": "NEW RELEASE",
-        "background": "https://kimi-file.moonshot.cn/prod-chat-kimi/kfs/4/2/2026-04-20/1d7j2jpl3v89kkei5mq70?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1",
-        "accentColor": "#00e0ff",
-        "overlayOpacity": 0.5,
-        "textAlign": "center"
+        "title": "AI in 2025",
+        "subtitle": "Every metric you need to know",
+        "tagline": "Full Breakdown",
+        "accentColor": "#a78bfa",
+        "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
       },
-      "audio": "audio/s1.wav",
-      "duration": 6
-    },
-    {
-      "template": "GlassVideoSection",
-      "props": {
-        "video": "videos/drone_hills.mp4",
-        "title": "State-of-the-Art Coding",
-        "subtitle": "Long-horizon execution and agent swarm capabilities"
-      },
-      "audio": "audio/s2.wav",
       "duration": 8
     },
     {
-      "template": "GlassSplitFeature",
+      "template": "GlassLogoIntro",
       "props": {
-        "title": "Long-Horizon Coding",
-        "text": "Kimi K2.6 shows strong improvements across programming languages and tasks. On the internal Kimi Code Bench, K2.6 demonstrates significant improvements over K2.5.",
-        "image": "https://kimi-file.moonshot.cn/prod-chat-kimi/kfs/4/2/2026-04-20/1d7j305qav1fc641b5670?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1",
-        "background": "https://images.unsplash.com/photo-1518770660439-4636190af475"
-      },
-      "audio": "audio/s3.wav",
-      "duration": 9
-    },
-    {
-      "template": "GlassBarChart",
-      "props": {
-        "title": "Coding Benchmarks",
-        "values": [66.7, 58.6, 80.2, 52.2, 89.6],
-        "labels": ["Terminal-Bench", "SWE-Pro", "SWE-Verified", "SciCode", "LiveCodeBench"],
-        "background": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
-        "accentColor": "#00e0ff"
-      },
-      "audio": "audio/s4.wav",
-      "duration": 9
-    },
-    {
-      "template": "GlassCodeBlock",
-      "props": {
-        "title": "Deploy Agent Swarms",
-        "language": "typescript",
-        "code": "const swarm = new AgentSwarm({\n  model: 'kimi-k2.6',\n  agents: 300,\n  maxSteps: 4000\n});\nswarm.execute(task);",
-        "background": "https://kimi-file.moonshot.cn/prod-chat-kimi/kfs/4/2/2026-04-20/1d7j1727f2ena623likig?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1",
-        "accentColor": "#22c55e"
-      },
-      "audio": "audio/s5.wav",
-      "duration": 8
-    },
-    {
-      "template": "Glass2Donut",
-      "props": {
-        "title": "Terminal-Bench 2.0",
-        "leftValue": 51,
-        "leftLabel": "Kimi K2.5",
-        "rightValue": 67,
-        "rightLabel": "Kimi K2.6",
-        "background": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+        "logo": "logos/logo.png",
+        "name": "PromptEngineer",
+        "tagline": "AI tools for builders",
         "accentColor": "#a78bfa"
       },
-      "audio": "audio/s6.wav",
       "duration": 6
     },
     {
-      "template": "GlassImageFocus",
+      "template": "Glass2Stats",
       "props": {
-        "title": "Real-World Impact",
-        "image": "https://kimi-file.moonshot.cn/prod-chat-kimi/kfs/4/2/2026-04-20/1d7j16siav1fc641arbr0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"
+        "leftValue": "10x",
+        "leftLabel": "faster code generation",
+        "rightValue": "67%",
+        "rightLabel": "reduction in bugs",
+        "tagline": "Measured Results",
+        "accentColor": "#00e0ff",
+        "background": "https://images.unsplash.com/photo-1518770660439-4636190af475"
       },
-      "audio": "audio/s7.wav",
-      "duration": 5
+      "duration": 7
     },
     {
-      "template": "Glass3Donut",
+      "template": "GlassProgress",
       "props": {
-        "title": "Enterprise Performance",
-        "values": [96.6, 80.2, 73.1],
-        "labels": ["Tool Success Rate", "SWE-Bench Verified", "OSWorld-Verified"],
-        "background": "https://kimi-file.moonshot.cn/prod-chat-kimi/kfs/4/2/2026-04-20/1d7j2vv53v89kkei5on5g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1",
-        "accentColor": "#f59e0b"
+        "title": "Model Capabilities",
+        "accentColor": "#6366f1",
+        "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
+        "items": [
+          { "label": "Coding", "value": 96 },
+          { "label": "Reasoning", "value": 91 },
+          { "label": "Math", "value": 84 },
+          { "label": "Vision", "value": 78 },
+          { "label": "Multilingual", "value": 72 }
+        ]
       },
-      "audio": "audio/s8.wav",
+      "duration": 9
+    },
+    {
+      "template": "GlassLineChart",
+      "props": {
+        "title": "Monthly Active Users",
+        "callout": "+340%",
+        "calloutLabel": "growth in 12 months",
+        "accentColor": "#22c55e",
+        "background": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe",
+        "values": [12, 18, 24, 31, 40, 58, 74, 95, 130, 180, 240, 320],
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ]
+      },
+      "duration": 9
+    },
+    {
+      "template": "GlassStackCards",
+      "props": {
+        "heading": "Why Developers Choose It",
+        "accentColor": "#f472b6",
+        "background": "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
+        "items": [
+          {
+            "icon": "⚡",
+            "title": "Blazing Fast",
+            "text": "Responses in under 200ms with edge-optimized inference."
+          },
+          {
+            "icon": "🔒",
+            "title": "Private by Default",
+            "text": "Zero data retention. Your prompts never leave your infra."
+          },
+          {
+            "icon": "🧠",
+            "title": "Long Context",
+            "text": "200K token window handles entire codebases in one shot."
+          },
+          {
+            "icon": "🔧",
+            "title": "Tool Use",
+            "text": "Native function calling with structured JSON output."
+          }
+        ]
+      },
       "duration": 10
     },
     {
-      "template": "GlassSplitFeature",
+      "template": "GlassComparison",
       "props": {
-        "title": "Coding-Driven Design",
-        "text": "Kimi K2.6 turns simple prompts into complete front-end interfaces with structured layouts, interactive elements, and rich animations. It spans authentication to database operations for full-stack workflows.",
-        "image": "https://kimi-file.moonshot.cn/prod-chat-kimi/kfs/4/2/2026-04-20/1d7j30aiav1fc641b5710?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1",
-        "background": "https://images.unsplash.com/photo-1492724441997-5dc865305da7"
+        "title": "Manual vs AI-Assisted Development",
+        "accentColor": "#22c55e",
+        "background": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+        "left": {
+          "label": "Manual",
+          "icon": "🐌",
+          "points": [
+            "Write boilerplate from scratch every time",
+            "Hours spent on repetitive CRUD code",
+            "Tests written last — or never",
+            "Docs always out of date"
+          ]
+        },
+        "right": {
+          "label": "With AI",
+          "icon": "🚀",
+          "points": [
+            "Generate full components in seconds",
+            "Focus only on business logic",
+            "Tests auto-generated alongside code",
+            "Docs written inline, always current"
+          ]
+        }
       },
-      "audio": "audio/s9.wav",
+      "duration": 10
+    },
+    {
+      "template": "GlassTerminal",
+      "props": {
+        "title": "Deploy in 3 commands",
+        "accentColor": "#22c55e",
+        "lines": [
+          "npm install -g @anthropic-ai/sdk",
+          "export ANTHROPIC_API_KEY=sk-ant-...",
+          "node run-agent.js --task 'build me a landing page'"
+        ]
+      },
       "duration": 9
-    },
-    {
-      "template": "GlassBarChart",
-      "props": {
-        "title": "Agentic Benchmarks",
-        "values": [54.0, 83.2, 92.5, 50.0, 73.1],
-        "labels": ["HLE-Full", "BrowseComp", "DeepSearchQA", "Toolathlon", "OSWorld"],
-        "background": "https://images.unsplash.com/photo-1677442136019-21780ecad995",
-        "accentColor": "#ec4899"
-      },
-      "audio": "audio/s10.wav",
-      "duration": 8
-    },
-    {
-      "template": "GlassDonut",
-      "props": {
-        "title": "Tool Invocation Success",
-        "value": 96,
-        "label": "CodeBuddy Evaluation",
-        "background": "https://images.unsplash.com/photo-1518770660439-4636190af475",
-        "accentColor": "#22c55e"
-      },
-      "audio": "audio/s11.wav",
-      "duration": 5
-    },
-    {
-      "template": "GlassVideoSection",
-      "props": {
-        "video": "videos/drone_hills.mp4",
-        "title": "Proactive 24/7 Agents",
-        "subtitle": "5 days of autonomous operation without human oversight"
-      },
-      "audio": "audio/s12.wav",
-      "duration": 6
     },
     {
       "template": "GlassOutro",
       "props": {
-        "title": "Try Kimi K2.6 Today",
-        "subtitle": "Kimi.com · API · Kimi Code · OpenClaw",
+        "title": "That's all 22 templates.",
+        "subtitle": "Subscribe for more AI dev content",
         "logo": "logos/logo.png",
-        "backgroundVideo": "videos/drone_hills.mp4",
-        "accentColor": "#00e0ff"
+        "accentColor": "#a78bfa"
       },
-      "audio": "audio/s13.wav",
-      "duration": 9
+      "duration": 6
     }
   ]
 }
