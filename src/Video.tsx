@@ -1,4 +1,4 @@
-import { Series } from "remotion";
+import { Series, Audio, staticFile } from "remotion";
 import * as Templates from "./templates";
 import data from "./video_data.json";
 
@@ -24,6 +24,11 @@ export const GlassVideo = () => {
               {...scene.props}
               durationInFrames={scene.duration * 60}
             />
+            {scene.audio && (
+              <Audio
+                src={staticFile(scene.audio)}
+              />
+            )}
           </Series.Sequence>
         );
       })}

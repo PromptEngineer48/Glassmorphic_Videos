@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import torch; print\\('CUDA available:', torch.cuda.is_available\\(\\)\\); print\\('CUDA version:', torch.version.cuda\\); print\\('Device count:', torch.cuda.device_count\\(\\)\\); print\\('cuDNN version:', torch.backends.cudnn.version\\(\\) if torch.cuda.is_available\\(\\) else 'N/A'\\)\")",
+      "Bash(pip list *)",
+      "Bash(/c/Users/palas/miniconda3/envs/auto_video/python.exe -c \"import torch; print\\('CUDA:', torch.cuda.is_available\\(\\), '| Version:', torch.version.cuda, '| Device:', torch.cuda.get_device_name\\(0\\) if torch.cuda.is_available\\(\\) else 'none'\\)\")",
+      "Bash(/c/Users/palas/anaconda3/envs/auto_video/python.exe -c \"import torch; print\\('CUDA:', torch.cuda.is_available\\(\\), '| CUDA version:', torch.version.cuda, '| Device:', torch.cuda.get_device_name\\(0\\) if torch.cuda.is_available\\(\\) else 'none'\\)\")",
+      "Bash(/c/Users/palas/anaconda3/envs/youtube-shorts/python.exe -c \"import torch; print\\('torch version:', torch.__version__\\); print\\('CUDA version:', torch.version.cuda\\); print\\('CUDA available:', torch.cuda.is_available\\(\\)\\); import torch.cuda; print\\('CUDA device count:', torch.cuda.device_count\\(\\)\\)\")",
+      "Bash(nvidia-smi)",
+      "Bash(/c/Users/palas/anaconda3/envs/youtube-shorts/python.exe -c \"import qwen_tts; print\\('qwen_tts OK'\\)\")",
+      "Bash(/c/Users/palas/anaconda3/envs/youtube-shorts/python.exe -c \"import transformers; print\\('transformers:', transformers.__version__\\)\")",
+      "Bash(/c/Users/palas/anaconda3/envs/youtube-shorts/python.exe -c \"import soundfile, librosa; print\\('OK'\\)\")",
+      "Bash(/c/Users/palas/anaconda3/envs/qwen_tts/python.exe -c \"import torch; print\\('CUDA:', torch.cuda.is_available\\(\\)\\)\")",
+      "Read(//d/Prompt Engineer48/In-Progress/voice-clone/**)",
+      "Bash(\"d:/Prompt Engineer48/In-Progress/voice-clone/.venv/Scripts/python.exe\" -c \"import torch; print\\('torch:', torch.__version__, '| CUDA:', torch.cuda.is_available\\(\\)\\)\")",
+      "Bash(\"d:/Prompt Engineer48/In-Progress/voice-clone/.venv/Scripts/python.exe\" -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(\"d:/Prompt Engineer48/In-Progress/voice-clone/.venv/Scripts/pip.exe\" list)"
+    ]
+  }
+}

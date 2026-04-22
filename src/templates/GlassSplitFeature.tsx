@@ -21,9 +21,22 @@ padding:80
 
 <GlassCard>
 
-<h2>{title}</h2>
+<h2 style={{
+	fontSize: 52,
+	fontWeight: 800,
+	color: "#3b9eff",
+	lineHeight: 1.15,
+	margin: "0 0 24px 0",
+	letterSpacing: -1,
+}}>{title}</h2>
 
-<p>{text}</p>
+<p style={{
+	fontSize: 28,
+	fontWeight: 600,
+	color: "#ffffff",
+	lineHeight: 1.6,
+	margin: 0,
+}}>{text}</p>
 
 </GlassCard>
 
